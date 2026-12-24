@@ -5,7 +5,7 @@
 <br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jsonj.net-ff2fd0?style=for-the-badge&labelColor=12081f)](https://jsonj.net/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224b)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224c)
 [![Email](https://img.shields.io/badge/Email-jay%40jsonj.net-d8ccf0?style=for-the-badge&labelColor=12081f)](mailto:jay@jsonj.net)
 
 </div>
@@ -43,7 +43,8 @@ Web Development Manager at a financial-services company — shareholder
 reporting with Salesforce SSO + embedded Power BI, a customer portal on
 AngularJS/ASP.NET, Snowflake data models, an F&I Deal Log in ASP.NET Core
 on .NET 11 and Azure that works directly with Snowflake (built with
-Claude as the AI coding assistant), and integrations across
+Claude as the AI coding assistant), a Python pipeline that loads SQL
+Server data into Snowflake stages, and integrations across
 Stripe, Twilio, Sage Intacct, and half a dozen other vendor APIs.
 
 ### Self-directed work
