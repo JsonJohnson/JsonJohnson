@@ -58,5 +58,5 @@ schematics, and what each one taught me: **[jsonj.net](https://jsonj.net/)**
 ---
 
 <div align="center">
-<sub>Central Ohio · <a href="https://jsonj.net">jsonj.net</a> · <a href="https://jsonj.net/">cyberspace</a> is one of 52 themes on the site — pick another in the header</sub>
+<sub>Central Ohio · <a href="https://jsonj.net">jsonj.net</a></sub>
 </div>
