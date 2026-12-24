@@ -5,7 +5,7 @@
 <br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jsonj.net-ff2fd0?style=for-the-badge&labelColor=12081f)](https://jsonj.net/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224e)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224f)
 [![Email](https://img.shields.io/badge/Email-jay%40jsonj.net-d8ccf0?style=for-the-badge&labelColor=12081f)](mailto:jay@jsonj.net)
 
 </div>
