@@ -4,8 +4,8 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jsonj.net-ff2fd0?style=for-the-badge&labelColor=12081f)](https://jsonj.net/about/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jsonj.net-ff2fd0?style=for-the-badge&labelColor=12081f)](https://jsonj.net/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2fe0ff?style=for-the-badge&labelColor=12081f)](https://jsonj.net/Jay_Johnson_Resume.pdf?v=20261224b)
 [![Email](https://img.shields.io/badge/Email-jay%40jsonj.net-d8ccf0?style=for-the-badge&labelColor=12081f)](mailto:jay@jsonj.net)
 
 </div>
@@ -41,9 +41,9 @@ Remote-only · U.S. citizen, no sponsorship required · full-time or contract
 
 Web Development Manager at a financial-services company — shareholder
 reporting with Salesforce SSO + embedded Power BI, a customer portal on
-AngularJS/ASP.NET, Snowflake data models, an ASP.NET Core application on
-.NET 11 and Azure that works directly with Snowflake (built with Claude
-as the AI coding assistant), and integrations across
+AngularJS/ASP.NET, Snowflake data models, an F&I Deal Log in ASP.NET Core
+on .NET 11 and Azure that works directly with Snowflake (built with
+Claude as the AI coding assistant), and integrations across
 Stripe, Twilio, Sage Intacct, and half a dozen other vendor APIs.
 
 ### Self-directed work
@@ -53,10 +53,10 @@ AI assistants and agent stacks, a nuclear-compliance SaaS prototype, an
 arbitrage engine with more history than it looks like, network security
 tooling, embedded firmware, and a benchmark suite for sizing local GPU
 inference. Full write-ups with real measured numbers, architecture
-schematics, and what each one taught me: **[jsonj.net/about](https://jsonj.net/about/)**
+schematics, and what each one taught me: **[jsonj.net](https://jsonj.net/)**
 
 ---
 
 <div align="center">
-<sub>Central Ohio · <a href="https://jsonj.net">jsonj.net</a> · <a href="https://jsonj.net/about/">cyberspace</a> is one of 52 themes on the site — pick another in the header</sub>
+<sub>Central Ohio · <a href="https://jsonj.net">jsonj.net</a> · <a href="https://jsonj.net/">cyberspace</a> is one of 52 themes on the site — pick another in the header</sub>
 </div>
