@@ -25,9 +25,10 @@ Remote-only · U.S. citizen, no sponsorship required · full-time or contract
 <div align="center">
 
 ![C#](https://img.shields.io/badge/C%23-12081f?style=flat-square&logo=csharp&logoColor=ff3333)
-![.NET](https://img.shields.io/badge/.NET_6%2F7%2F8-12081f?style=flat-square&logo=dotnet&logoColor=ffbb33)
+![.NET](https://img.shields.io/badge/.NET_Core_%2F_.NET_11-12081f?style=flat-square&logo=dotnet&logoColor=ffbb33)
 ![Python](https://img.shields.io/badge/Python-12081f?style=flat-square&logo=python&logoColor=bbff33)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-12081f?style=flat-square&logo=microsoftsqlserver&logoColor=33ff33)
+![Azure](https://img.shields.io/badge/Azure-12081f?style=flat-square&logoColor=33ffbb)
 ![Snowflake](https://img.shields.io/badge/Snowflake-12081f?style=flat-square&logo=snowflake&logoColor=33ffbb)
 ![Docker](https://img.shields.io/badge/Docker-12081f?style=flat-square&logo=docker&logoColor=33bbff)
 ![Power BI](https://img.shields.io/badge/Power_BI-12081f?style=flat-square&logo=powerbi&logoColor=6a6aff)
@@ -40,7 +41,9 @@ Remote-only · U.S. citizen, no sponsorship required · full-time or contract
 
 Web Development Manager at a financial-services company — shareholder
 reporting with Salesforce SSO + embedded Power BI, a customer portal on
-AngularJS/ASP.NET, Snowflake data models, and integrations across
+AngularJS/ASP.NET, Snowflake data models, an ASP.NET Core application on
+.NET 11 and Azure that works directly with Snowflake (built with Claude
+as the AI coding assistant), and integrations across
 Stripe, Twilio, Sage Intacct, and half a dozen other vendor APIs.
 
 ### Self-directed work
